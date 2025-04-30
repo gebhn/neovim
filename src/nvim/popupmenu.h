@@ -31,10 +31,12 @@ EXTERN struct {
 } pum_want;
 
 
-#ifdef INCLUDE_GENERATED_DECLARATIONS
 # include "popupmenu.h.generated.h"
 typedef enum {
   kInfoAlignMenu = 0,
   kInfoAlignItem,
 } PumInfoAlign;
+
+#ifdef INCLUDE_GENERATED_DECLARATIONS
+# include "popupmenu.h.generated.h"
 #endif
